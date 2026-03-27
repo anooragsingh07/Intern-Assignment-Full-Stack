@@ -1,0 +1,202 @@
+/* Amazon-like Theme Colors */
+:root {
+  --amazon-dark: #131921;
+  --amazon-light: #232f3e;
+  --amazon-orange: #febd69;
+  --amazon-yellow: #f3a847;
+  --amazon-blue: #146eb4;
+}
+
+/* Base Styles */
+body {
+  background-color: #eaeded;
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+/* Navbar Styles */
+.navbar-amazon {
+  background-color: var(--amazon-dark) !important;
+}
+
+.navbar-amazon-bottom {
+  background-color: var(--amazon-light);
+  padding: 8px 0;
+}
+
+/* Search Bar */
+.search-bar {
+  flex: 1;
+  max-width: 800px;
+}
+
+.search-bar .input-group {
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.search-bar input {
+  border: none;
+  padding: 10px 15px;
+  font-size: 15px;
+}
+
+.search-bar input:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.search-bar .btn-search {
+  background-color: var(--amazon-orange);
+  border: none;
+  padding: 0 15px;
+}
+
+.search-bar .btn-search:hover {
+  background-color: var(--amazon-yellow);
+}
+
+/* Product Card Amazon Style */
+.product-card-amazon {
+  background: white;
+  border: none;
+  border-radius: 0;
+  transition: box-shadow 0.2s;
+}
+
+.product-card-amazon:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.product-card-amazon .product-image {
+  height: 200px;
+  object-fit: contain;
+  padding: 15px;
+  background: white;
+}
+
+.product-card-amazon .card-body {
+  padding: 12px;
+}
+
+.product-card-amazon .product-title {
+  color: #007185;
+  font-size: 14px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-card-amazon .product-title:hover {
+  color: #c45500;
+  text-decoration: underline;
+}
+
+.product-card-amazon .price-symbol {
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.product-card-amazon .price-whole {
+  font-size: 28px;
+  font-weight: 400;
+}
+
+/* Amazon Orange Button */
+.btn-amazon {
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  border: 1px solid #a88734;
+  border-radius: 3px;
+  color: #111;
+  font-size: 13px;
+  padding: 8px 10px;
+}
+
+.btn-amazon:hover {
+  background: linear-gradient(to bottom, #f5d78e, #eeb933);
+  color: #111;
+}
+
+/* Amazon Yellow Button */
+.btn-amazon-yellow {
+  background: linear-gradient(to bottom, #ffe8a3, #ffce44);
+  border: 1px solid #9c7e31;
+  border-radius: 20px;
+  color: #111;
+  font-size: 13px;
+  padding: 10px 20px;
+}
+
+.btn-amazon-yellow:hover {
+  background: linear-gradient(to bottom, #ffe08a, #f5c230);
+}
+
+/* Cart Styles */
+.cart-item-amazon {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  padding: 20px;
+}
+
+.cart-item-amazon:last-child {
+  border-bottom: none;
+}
+
+/* Checkout Card */
+.checkout-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Rating Stars */
+.stars {
+  color: #de7921;
+}
+
+/* Prime Badge */
+.prime-badge {
+  color: #007185;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Delivery Text */
+.delivery-text {
+  color: #007600;
+  font-size: 12px;
+}
+
+/* Category Nav */
+.category-nav {
+  background-color: var(--amazon-light);
+}
+
+.category-nav a {
+  color: white;
+  font-size: 14px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.category-nav a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Loading */
+.loading-spinner {
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Footer */
+.footer-amazon {
+  background-color: var(--amazon-light);
+  color: white;
+  padding: 40px 0;
+  margin-top: 40px;
+}

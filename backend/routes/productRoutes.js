@@ -3,6 +3,7 @@
 // ============================================
 // Defines URL endpoints for product operations
 // Base path: /api/products
+// RESTful API design pattern
 
 const express = require('express');
 const router = express.Router();

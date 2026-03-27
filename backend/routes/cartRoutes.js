@@ -3,6 +3,7 @@
 // ============================================
 // Defines URL endpoints for shopping cart operations
 // Base path: /api/cart
+// RESTful API design pattern
 
 const express = require('express');
 const router = express.Router();

@@ -3,6 +3,7 @@
 // ============================================
 // Defines URL endpoints for order operations
 // Base path: /api/orders
+// RESTful API design pattern
 
 const express = require('express');
 const router = express.Router();
